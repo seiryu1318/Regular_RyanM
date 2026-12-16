@@ -1462,6 +1462,8 @@
       th { position: static; color: #111; background: #eee; }
       td, .rule-text, .subtitle, .sub, .profile-head p { color: #222; }
     }
+    .utility-menu-popover a.navigation-button { width: 100%; min-width: 0; min-height: 44px; padding-inline: 12px; gap: 8px; white-space: nowrap; }
+    .utility-menu-popover a.navigation-button .ui-icon { width: 16px; height: 16px; flex: none; }
   </style>
 </head>
 <body>
@@ -1476,7 +1478,7 @@
           <summary><span class="ui-icon icon-filter-controls" aria-hidden="true"></span><span>도구</span></summary>
           <div class="utility-menu-popover">
             <a class="button navigation-button button-with-icon" href="https://seiryu1318.github.io/Regular_Ryan/"><span class="ui-icon icon-device" aria-hidden="true"></span><span>PC 버전</span></a>
-            <a class="button navigation-button portal-button button-with-icon" href="https://seiryu1318.github.io/Ergosphere_Ryan/"><span class="ui-icon icon-home" aria-hidden="true"></span><span>라이언의 대입포털로 돌아가기</span></a>
+            <a class="button navigation-button portal-button button-with-icon" href="https://seiryu1318.github.io/Ergosphere_Ryan/"><span class="ui-icon icon-home" aria-hidden="true"></span><span>자체 대입 포털</span></a>
             <button class="button theme-toggle button-with-icon" id="themeToggle" type="button" aria-pressed="false"><span class="ui-icon icon-moon theme-icon" aria-hidden="true"></span><span class="theme-toggle-label">다크 모드</span></button>
             <button class="button button-with-icon" id="resetAll" type="button"><span class="ui-icon icon-filter-controls" aria-hidden="true"></span><span>필터 초기화</span></button>
             <button class="button primary button-with-icon" id="exportCsv" type="button"><span class="ui-icon icon-download" aria-hidden="true"></span><span>입결 CSV 저장</span></button>
